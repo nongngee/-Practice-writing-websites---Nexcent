@@ -236,9 +236,6 @@ header {
     color: #4CAF4F;
     margin: 0px 0px 10px 0px;
 }
-.helping-text p {
-    color: #717171;
-}
 
 .helping-quantity {
     display: flex;
@@ -291,6 +288,7 @@ header {
     margin: 20px 0px;
     margin-bottom: 35px;
     color: #717171;
+    font-size: 14px;
 }
 
 .celender-learnmore-btn {
@@ -299,4 +297,96 @@ header {
     border-radius: 5px;
     color: white;
     padding: 15px 35px;
+}
+
+/* sec customer */
+.sec-customer {
+    background-color: #F5F7FA;
+    height: 390px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+    padding-left: 600px;
+}
+
+.customer-text {
+    max-width: 700px;
+}
+.customer-text h5 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #717171;
+}
+.customer-text h4 {
+    font-size: 20px;
+    margin: 20px 0px 15px 0px;
+    color: #4CAF4F;
+}
+.customer-text p {
+    font-size: 16px;
+    color: #89939E;
+}
+
+.customer-frame14 {
+    display: flex;
+    align-items: center;
+    margin-top: 35px;
+    gap: 30px;
+}
+.customer-frame14 a {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4CAF4F;
+    text-decoration: none;
+}
+
+/* sec Community Update */
+.sec-commu-update {
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.sec-commu-update h1 {
+    font-size: 36px;
+    color: #4D4D4D;
+}
+.sec-commu-update p {
+    max-width: 600px;
+    margin-top: 15px;
+    margin-bottom: 250px;
+    font-size: 16px;
+    color: #717171;
+}
+/* card */
+.commu-update-card {
+    display: flex;
+    margin-bottom: 50px;
+    gap: 30px;
+}
+
+[class ^= card] {
+    background-color: #F5F7FA;
+    max-width: 317px;
+    height: 176px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 15px;
+    gap: 20px;
+}
+/* มาแก้ตรงนี้ต่อ */
+[class ^= card] h4 {
+    font-size: 20px;
+    color: #717171;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start; 
+    padding-bottom: px;
 }
