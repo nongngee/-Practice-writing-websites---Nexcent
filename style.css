@@ -374,12 +374,11 @@ header {
 
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-    padding: 15px 15px;
+    padding: 15px 18px;
     gap: 20px;
 }
-/* มาแก้ตรงนี้ต่อ */
 [class ^= card] h4 {
     font-size: 20px;
     color: #717171;
@@ -388,5 +387,36 @@ header {
     flex-direction: column;
     justify-content: center;
     align-items: start; 
-    padding-bottom: px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+[class ^= card] a {
+    color: #4CAF4F;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* sce footer */
+.footer-frame16 {
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    background-color: #F5F7FA;
+}
+.footer-frame16 h1 {
+    font-size: 64px;
+    max-width: 800px;
+    text-align: center;
+}
+.footer-frame16 button {
+    padding: 12px 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF4F;
+    color: #FFFFFF;
 }
